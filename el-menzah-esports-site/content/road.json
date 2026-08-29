@@ -1,0 +1,11 @@
+{
+  "eyebrow": "The Qualification Run",
+  "title": "Road to Los Angeles 2026",
+  "intro": "The path from Tunis to the Global Esports Games Finals, stage by stage.",
+  "steps": [
+    { "num": "01", "title": "Open Qualifiers", "sub": "Regional entry", "active": false },
+    { "num": "02", "title": "MENA Regional Finals", "sub": "Top seed secured", "active": false },
+    { "num": "03", "title": "Global Esports Games — Qualified", "sub": "Los Angeles, 2026", "active": true },
+    { "num": "04", "title": "LA 2026 World Finals", "sub": "Next up", "active": false }
+  ]
+}

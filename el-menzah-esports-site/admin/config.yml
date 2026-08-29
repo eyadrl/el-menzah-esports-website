@@ -1,0 +1,158 @@
+backend:
+  name: git-gateway
+  branch: main
+
+# Where uploaded images (e.g. new coach photos, a new crest) get stored.
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+# Shows a live "publish" flow: edits are drafted, then published (committed) to the site.
+publish_mode: editorial_workflow
+
+locale: "en"
+
+collections:
+  - name: "home"
+    label: "Home Page"
+    files:
+      - name: "home"
+        label: "Home Page Content"
+        file: "content/home.json"
+        fields:
+          - { label: "Hero Eyebrow", name: "hero_eyebrow", widget: "string" }
+          - { label: "Hero Title (main word)", name: "hero_title_main", widget: "string" }
+          - { label: "Hero Title (accent word)", name: "hero_title_accent", widget: "string" }
+          - { label: "Hero Subtext", name: "hero_sub", widget: "text" }
+          - { label: "Hero Primary Button Label", name: "hero_primary_label", widget: "string" }
+          - { label: "Hero Primary Button Link", name: "hero_primary_url", widget: "string" }
+          - { label: "Hero Secondary Button Label", name: "hero_secondary_label", widget: "string" }
+          - { label: "Hero Secondary Button Link", name: "hero_secondary_url", widget: "string" }
+          - label: "Scrolling Marquee Lines"
+            name: "marquee"
+            widget: "list"
+            field: { label: "Line", name: "line", widget: "string" }
+          - { label: "About Eyebrow", name: "about_eyebrow", widget: "string" }
+          - { label: "About Title (HTML, <br> allowed)", name: "about_title", widget: "string" }
+          - label: "About Paragraphs (HTML allowed, e.g. <b>bold</b>)"
+            name: "about_paragraphs"
+            widget: "list"
+            field: { label: "Paragraph", name: "paragraph", widget: "text" }
+          - label: "About Stats"
+            name: "about_stats"
+            widget: "list"
+            fields:
+              - { label: "Number/Value", name: "num", widget: "string" }
+              - { label: "Label", name: "label", widget: "string" }
+          - { label: "Footer Tagline (after the copyright year)", name: "footer_tagline", widget: "string" }
+          - { label: "Instagram URL", name: "instagram_url", widget: "string" }
+          - { label: "Facebook URL", name: "facebook_url", widget: "string" }
+
+  - name: "games"
+    label: "Games Page"
+    files:
+      - name: "games"
+        label: "Games Page Content"
+        file: "content/games.json"
+        fields:
+          - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Intro Text", name: "intro", widget: "text" }
+          - label: "Games List"
+            name: "games"
+            widget: "list"
+            fields:
+              - { label: "Game Name", name: "name", widget: "string" }
+              - { label: "Logo Image URL", name: "logo", widget: "image", choose_url: true }
+
+  - name: "squad"
+    label: "Squad Page"
+    files:
+      - name: "squad"
+        label: "Squad Page Content"
+        file: "content/squad.json"
+        fields:
+          - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Intro Text", name: "intro", widget: "text" }
+          - label: "Stats Row"
+            name: "stats"
+            widget: "list"
+            fields:
+              - { label: "Number", name: "num", widget: "string" }
+              - { label: "Label", name: "label", widget: "string" }
+          - label: "Players"
+            name: "players"
+            widget: "list"
+            summary: "{{name}} ({{tag}})"
+            fields:
+              - { label: "Initials (for the badge)", name: "initials", widget: "string" }
+              - { label: "Flag Emoji", name: "flag", widget: "string" }
+              - { label: "Full Name", name: "name", widget: "string" }
+              - { label: "Gamer Tag", name: "tag", widget: "string" }
+              - { label: "Meta (country / age)", name: "meta", widget: "string" }
+              - label: "Games"
+                name: "games"
+                widget: "list"
+                field: { label: "Game", name: "game", widget: "string" }
+              - { label: "Badge (e.g. Head Coach — leave blank if none)", name: "badge", widget: "string", required: false }
+              - { label: "Federation Profile URL", name: "url", widget: "string" }
+          - { label: "Also Assigned (staff line)", name: "also_assigned", widget: "string" }
+          - { label: "Source Note", name: "source_note", widget: "text" }
+          - { label: "Source URL", name: "source_url", widget: "string" }
+
+  - name: "coaches"
+    label: "Coaches Page"
+    files:
+      - name: "coaches"
+        label: "Coaches Page Content"
+        file: "content/coaches.json"
+        fields:
+          - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Intro Text", name: "intro", widget: "text" }
+          - label: "Coaches"
+            name: "coaches"
+            widget: "list"
+            summary: "{{name}} — {{role}}"
+            fields:
+              - { label: "Role", name: "role", widget: "string" }
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Meta (real name / other roles)", name: "meta", widget: "string" }
+              - { label: "Bio", name: "bio", widget: "text" }
+          - { label: "Also Assigned (staff line)", name: "also_assigned", widget: "string" }
+          - { label: "Source Note", name: "source_note", widget: "text" }
+
+  - name: "road"
+    label: "Road to LA Page"
+    files:
+      - name: "road"
+        label: "Road to LA Content"
+        file: "content/road.json"
+        fields:
+          - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Intro Text", name: "intro", widget: "text" }
+          - label: "Timeline Steps"
+            name: "steps"
+            widget: "list"
+            summary: "{{num}} — {{title}}"
+            fields:
+              - { label: "Step Number", name: "num", widget: "string" }
+              - { label: "Step Title", name: "title", widget: "string" }
+              - { label: "Step Subtitle", name: "sub", widget: "string" }
+              - { label: "Is this the current stage?", name: "active", widget: "boolean", default: false }
+
+  - name: "join"
+    label: "Join Page"
+    files:
+      - name: "join"
+        label: "Join Page Content"
+        file: "content/join.json"
+        fields:
+          - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Body Text", name: "body", widget: "text" }
+          - { label: "Primary Button Label", name: "apply_label", widget: "string" }
+          - { label: "Primary Button Link", name: "apply_url", widget: "string" }
+          - { label: "Secondary Button Label", name: "contact_label", widget: "string" }
+          - { label: "Secondary Button Link", name: "contact_url", widget: "string" }

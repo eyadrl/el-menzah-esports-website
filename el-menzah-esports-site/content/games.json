@@ -1,0 +1,18 @@
+{
+  "eyebrow": "Multi-Title Roster",
+  "title": "Games We Compete In",
+  "intro": "El Menzah E-Sports fields players across fighting, football-sim, tactical shooter, and sports titles.",
+  "games": [
+    { "name": "EA FC 26", "logo": "https://esports.tunesf.tn/media/13932/conversions/a0c2ad90fa3182fda98e25fc4d536541-mobile.webp" },
+    { "name": "Street Fighter 6", "logo": "https://esports.tunesf.tn/media/4233/conversions/80e713bd15bedd4c80701f9a5073545e-mobile.webp" },
+    { "name": "eFootball", "logo": "https://esports.tunesf.tn/media/22454/conversions/93f42d0cd4c1a420566bc1f1078e4d0e-mobile.webp" },
+    { "name": "Tekken 7", "logo": "https://esports.tunesf.tn/media/221/conversions/tekken7slide-mobile.webp" },
+    { "name": "Counter-Strike 2", "logo": "https://esports.tunesf.tn/media/13935/conversions/d511a0ec3dacfe723ce9d9baa212310b-mobile.webp" },
+    { "name": "Tekken 8", "logo": "https://esports.tunesf.tn/media/13926/conversions/bc12cb51e0d7788e5481d2774e5eeaac-mobile.webp" },
+    { "name": "eFootball Mobile", "logo": "https://esports.tunesf.tn/media/21100/conversions/4cfeb831bdd901c214f759efbd4c526a-mobile.webp" },
+    { "name": "Rocket League", "logo": "https://esports.tunesf.tn/media/4232/conversions/6de83da50993b1788754bc01dcc47d87-mobile.webp" },
+    { "name": "Clash Royale", "logo": "https://esports.tunesf.tn/media/18667/conversions/309dcc09b3c4ee486cb6c88448e9e76c-mobile.webp" },
+    { "name": "NBA 2K26", "logo": "https://esports.tunesf.tn/media/22497/conversions/f50ff8ef264b1a84c702fa45bdc1215f-mobile.webp" },
+    { "name": "eFootball Female", "logo": "https://esports.tunesf.tn/media/14648/conversions/9b92456693899d03b4713819687968f4-mobile.webp" }
+  ]
+}

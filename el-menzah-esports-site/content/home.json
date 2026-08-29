@@ -1,0 +1,25 @@
+{
+  "hero_eyebrow": "Tunis, Tunisia · Est. MCMLXII",
+  "hero_title_main": "EL MENZAH",
+  "hero_title_accent": "E-SPORTS",
+  "hero_sub": "Born in a Tunis neighbourhood, built for the world stage. One roster, one crest, one road — from local lobbies to the Global Esports Games.",
+  "hero_primary_label": "Follow the Road to LA",
+  "hero_primary_url": "road.html",
+  "hero_secondary_label": "Meet the Coaches",
+  "hero_secondary_url": "coaches.html",
+  "marquee": ["ROAD TO GLOBAL ESPORTS GAMES", "LOS ANGELES 2026 FINALS", "EL MENZAH E-SPORTS", "MCMLXII"],
+  "about_eyebrow": "The Crest",
+  "about_title": "Black for the grind.<br>Green for El Menzah.",
+  "about_paragraphs": [
+    "The badge carries <b>MCMLXII</b> — a nod to the neighbourhood we're named for — wrapped around a single letter mark built for one thing: recognition, on any server, in any language.",
+    "El Menzah E-Sports is a Tunisian competitive organisation built around discipline as much as mechanics. We train like the result is never guaranteed, because it isn't — <b>every seed at Global Esports Games was earned in a qualifier, not given.</b>"
+  ],
+  "about_stats": [
+    { "num": "MCMLXII", "label": "Crest Origin" },
+    { "num": "TUN", "label": "Based in Tunis" },
+    { "num": "LA'26", "label": "Finals Bound" }
+  ],
+  "footer_tagline": "El Menzah E-Sports. Est. MCMLXII crest, built for the road to Los Angeles.",
+  "instagram_url": "https://www.instagram.com/elmenzahe/",
+  "facebook_url": "https://www.facebook.com/people/El-Menzah-E-Sport/100063640955552/"
+}

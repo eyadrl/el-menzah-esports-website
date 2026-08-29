@@ -1,0 +1,38 @@
+{
+  "eyebrow": "Federation-Registered Roster",
+  "title": "The Squad",
+  "intro": "22 players, six titles, one crest — the full El Menzah E-Sport roster as registered with the Tunisian Esports Federation.",
+  "stats": [
+    { "num": "22", "label": "Licensed Players" },
+    { "num": "7", "label": "Tournaments" },
+    { "num": "2", "label": "Trophies" },
+    { "num": "377", "label": "Followers" }
+  ],
+  "players": [
+    { "initials": "KA", "flag": "🇹🇳", "name": "Khalil Abdelkhalek", "tag": "ZargaAbk", "meta": "Tunisia · Age 41", "games": ["EA FC 26"], "badge": "", "url": "https://esports.tunesf.com/e-community/player/28" },
+    { "initials": "HM", "flag": "🇹🇳", "name": "Haythem Marnaoui", "tag": "sl3a", "meta": "Tunisia · Age 21", "games": ["Tekken 8"], "badge": "", "url": "https://esports.tunesf.com/e-community/player/885" },
+    { "initials": "MM", "flag": "🇹🇳", "name": "Mohamed Amine Mabrouki", "tag": "yesCOPYxd", "meta": "Tunisia · Age 33", "games": ["eFootball"], "badge": "", "url": "https://esports.tunesf.com/e-community/player/915" },
+    { "initials": "WB", "flag": "🇹🇳", "name": "Wadii Bedoui", "tag": "Clawzy", "meta": "Tunisia", "games": ["eFootball"], "badge": "", "url": "https://esports.tunesf.com/e-community/player/921" },
+    { "initials": "MB", "flag": "🇹🇳", "name": "Mariem Bouricha", "tag": "Witchers_MTv", "meta": "Tunisia", "games": ["eFootball", "VALORANT", "Counter-Strike 2", "Rocket League"], "badge": "", "url": "https://esports.tunesf.com/e-community/player/925" },
+    { "initials": "MB", "flag": "🇹🇳", "name": "Mahdi Bedoui", "tag": "FeraL", "meta": "Tunisia", "games": ["eFootball", "eFootball Mobile", "Rocket League"], "badge": "Head Coach", "url": "https://esports.tunesf.com/e-community/player/926" },
+    { "initials": "HK", "flag": "🇹🇳", "name": "Helmi Kamel", "tag": "Halmouch_ssdd", "meta": "Tunisia", "games": ["eFootball"], "badge": "", "url": "https://esports.tunesf.com/e-community/player/927" },
+    { "initials": "MO", "flag": "🇹🇳", "name": "Mohamed Karim Oueslati", "tag": "mko", "meta": "Tunisia", "games": ["eFootball"], "badge": "", "url": "https://esports.tunesf.com/e-community/player/928" },
+    { "initials": "AS", "flag": "🇹🇳", "name": "Aymen Sbabti", "tag": "Mino", "meta": "Tunisia", "games": ["eFootball"], "badge": "", "url": "https://esports.tunesf.com/e-community/player/929" },
+    { "initials": "JS", "flag": "🇹🇳", "name": "Jawher Sbabti", "tag": "Djo", "meta": "Tunisia", "games": ["eFootball"], "badge": "", "url": "https://esports.tunesf.com/e-community/player/930" },
+    { "initials": "SM", "flag": "🇹🇳", "name": "Salim Mejri", "tag": "Slouma", "meta": "Tunisia", "games": ["eFootball"], "badge": "", "url": "https://esports.tunesf.com/e-community/player/933" },
+    { "initials": "BA", "flag": "🇹🇳", "name": "Bilel Ayara", "tag": "BlackLord", "meta": "Tunisia", "games": ["eFootball"], "badge": "", "url": "https://esports.tunesf.com/e-community/player/948" },
+    { "initials": "BM", "flag": "🇹🇳", "name": "Bounaouara Omar el Mokhtar", "tag": "Sukuna", "meta": "Tunisia", "games": ["eFootball Mobile", "eFootball"], "badge": "", "url": "https://esports.tunesf.com/e-community/player/1098" },
+    { "initials": "AJ", "flag": "🇹🇳", "name": "Akram Jaoua", "tag": "ARKANIOS07", "meta": "Tunisia", "games": ["EA FC 26"], "badge": "", "url": "https://esports.tunesf.com/e-community/player/2768" },
+    { "initials": "EA", "flag": "🇹🇳", "name": "El Karchani Amir", "tag": "Liluzionista", "meta": "Tunisia", "games": ["eFootball"], "badge": "Mental Coach", "url": "https://esports.tunesf.com/e-community/player/2848" },
+    { "initials": "JJ", "flag": "🇫🇷", "name": "Jérémy Jaeger", "tag": "Kampfer555JJ", "meta": "France", "games": ["eFootball"], "badge": "", "url": "https://esports.tunesf.com/e-community/player/2900" },
+    { "initials": "AK", "flag": "🇩🇿", "name": "Ahmed Adel Kharef", "tag": "--smKKK", "meta": "Algeria · Age 25", "games": ["Counter-Strike 2"], "badge": "", "url": "https://esports.tunesf.com/e-community/player/3121" },
+    { "initials": "AS", "flag": "🇹🇳", "name": "Achraf Salmi", "tag": "Ach8af-Rl", "meta": "Tunisia · Age 18", "games": ["Rocket League"], "badge": "", "url": "https://esports.tunesf.com/e-community/player/3802" },
+    { "initials": "AA", "flag": "🇹🇳", "name": "Aziz Ben Asseker", "tag": "Assekerino", "meta": "Tunisia", "games": ["Rocket League"], "badge": "", "url": "https://esports.tunesf.com/e-community/player/3812" },
+    { "initials": "MH", "flag": "🇹🇳", "name": "Mahmoud Ben Halima", "tag": "Moumou", "meta": "Tunisia", "games": ["Rocket League"], "badge": "", "url": "https://esports.tunesf.com/e-community/player/3871" },
+    { "initials": "MZ", "flag": "🇹🇳", "name": "Mohamed Zaidi", "tag": "Hama.", "meta": "Tunisia", "games": ["Rocket League"], "badge": "", "url": "https://esports.tunesf.com/e-community/player/3880" },
+    { "initials": "AD", "flag": "🇹🇳", "name": "Aziz Dey", "tag": "3aganga.", "meta": "Tunisia", "games": ["Rocket League"], "badge": "", "url": "https://esports.tunesf.com/e-community/player/3884" }
+  ],
+  "also_assigned": "Chihebeddine Zoghlami — Coach",
+  "source_note": "Source: Tunisian Esports Federation (TUNESF) player registry. Stats reflect the 2026 season. Tap a player to view their official profile.",
+  "source_url": "https://esports.tunesf.com/e-community/club/el-menzah-e-sport"
+}
